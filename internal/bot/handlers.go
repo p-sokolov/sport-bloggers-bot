@@ -146,7 +146,7 @@ func (h *Handler) handleSubscribers(session *UserSession, chatID int64, msg *tgb
 }
 
 func (h *Handler) confirmApplication(session *UserSession, chatID int64) {
-	adminChatID := int64(-5250004756)
+	adminChatID := int64(-5016334181)
 
 	h.bot.Send(
 		tgbotapi.NewMessage(
